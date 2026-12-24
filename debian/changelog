@@ -1,3 +1,9 @@
+deepin-calculator (6.6.2) unstable; urgency=medium
+
+  * fix: constrain hamburger menu blur to the rounded menu region
+
+ -- shenmo <shenmo@spark-app.store>  Thu, 24 Dec 2026 21:40:00 +0800
+
 deepin-calculator (6.6.1) unstable; urgency=medium
 
   * fix: prevent data loss when input contains both 。 and .
